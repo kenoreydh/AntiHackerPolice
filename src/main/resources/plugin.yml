@@ -1,0 +1,13 @@
+name: AntiHackerPolice
+version: '${version}'
+main: com.networkmc.antihackerpolice.AntiHackerPolice
+api-version: '1.21'
+depend: [Vault]
+softdepend: [PlaceholderAPI]
+commands:
+  policia:
+    description: Comandos principales de policia
+    aliases: [police]
+  modpagar:
+    description: Pagar a un policia por un reporte
+    permission: antihackerpolice.admin

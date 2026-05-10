@@ -1,0 +1,43 @@
+# ==========================================
+# AntiHackerPolice - Descripción y Funciones
+# ==========================================
+
+DESCRIPCIÓN EXTENSA:
+-------------------
+AntiHackerPolice es un sistema avanzado de supervisión y patrullaje diseñado para administradores y moderadores de servidores de Minecraft (versión 1.21+). A diferencia de los anti-cheats tradicionales basados en detección automática, este plugin empodera al equipo de staff proporcionándoles herramientas de investigación manual de alto rendimiento.
+
+El plugin permite a los usuarios autorizados entrar en un estado de "Patrulla" (Spectator Mode) donde pueden teletransportarse de forma anónima a jugadores sospechosos, monitorear su comportamiento y recolectar pruebas sin ser detectados. Además, introduce una economía de reportes donde los policías pueden recibir recompensas monetarias (vía Vault) por su trabajo de moderación, incentivando un servidor limpio y justo.
+
+FUNCIONES EXTENSAS:
+------------------
+1. Sistema de Patrullaje (Patrol Mode):
+   - Acceso instantáneo al modo espectador con un solo comando.
+   - Rotación automática entre jugadores activos en el servidor.
+   - Teletransporte sigiloso que no genera mensajes de log públicos.
+
+2. Gestión de Sospecha (Suspicion Manager):
+   - Algoritmo que rastrea niveles de sospecha basados en reportes y comportamientos.
+   - Interfaz visual (GUI) para ver la lista de jugadores más sospechosos en tiempo real.
+
+3. Sistema de Recompensas y Bounties:
+   - Integración completa con Vault para pagos automáticos.
+   - Comando /modpagar para que los administradores recompensen a los policías tras validar un baneo o sanción.
+
+4. Interfaz Gráfica (GUI) Intuitiva:
+   - Menú principal de policía para gestionar todas las funciones sin recordar comandos complejos.
+   - Listado de objetivos disponibles con información detallada.
+
+5. Mejoras de Investigación:
+   - Visión nocturna automática durante las incursiones (raids) para visibilidad total.
+   - Prevención de interacciones accidentales mientras se está en modo patrulla.
+
+6. Integración con PlaceholderAPI:
+   - Muestra estadísticas de la policía (reportes realizados, dinero ganado, nivel) en scoreboards o tablists.
+
+COMANDOS:
+- /policia (aliases: /police): Abre el menú principal de patrullaje.
+- /modpagar <jugador> <cantidad>: Recompensa a un policía por su trabajo.
+
+PERMISOS:
+- antihackerpolice.admin: Acceso a comandos administrativos y recompensas.
+- antihackerpolice.user: Acceso a las herramientas básicas de patrulla.
